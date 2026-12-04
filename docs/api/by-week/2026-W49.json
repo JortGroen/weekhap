@@ -1,5 +1,5 @@
 {
-  "content_hash": "b4b743d29425fdffd57c0819ad1bdb161f09668ff85962aa2d0ebd38d3ffa661",
+  "content_hash": "b918a97a6fcf8c980bc75759ce038a3a4ba5d3bea52bfb2cea178b756eeaca02",
   "date_range_text": "30 nov t/m 6 dec",
   "fruit": [
     {
@@ -51,9 +51,9 @@
   "schema_version": 1,
   "source": {
     "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
-    "fetched_at": "2026-11-26T21:30:38Z",
-    "modified": "2026-11-26T16:25:12",
-    "modified_gmt": "2026-11-26T15:25:12",
+    "fetched_at": "2026-12-04T09:40:40Z",
+    "modified": "2026-12-03T17:54:55",
+    "modified_gmt": "2026-12-03T16:54:55",
     "page_id": 19172,
     "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
   },

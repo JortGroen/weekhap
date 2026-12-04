@@ -1,0 +1,100 @@
+{
+  "content_hash": "cfc14ba12c9d5bb956da848834178cfb49397d618612e28684192219b479f60e",
+  "date_range_text": "7 t/m 13 dec",
+  "fruit": [
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Natyra appel",
+      "origin": "( in omschakeling) van Merkens uit Tricht",
+      "source_line": "Natyra appel ( in omschakeling) van Merkens uit Tricht (Biologisch)"
+    },
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Cara Cara sinaasappel",
+      "origin": "Italië",
+      "source_line": "Cara Cara sinaasappel uit Italië (Biologisch)"
+    },
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Kiwi gold uit Italië",
+      "origin": "",
+      "source_line": "Kiwi gold uit Italië (Biologisch)"
+    },
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": true,
+      "included_in_two_person_box": true,
+      "name": "Stoofperen",
+      "origin": "Lindegaard uit Beusichem",
+      "source_line": "Stoofperen van Lindegaard uit Beusichem (Biologisch)*"
+    }
+  ],
+  "iso_year": 2026,
+  "planner_additions": [
+    {
+      "name": "Eieren",
+      "origin": "planner_rule",
+      "quantity": 6,
+      "unit": "stuks"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
+    "fetched_at": "2026-12-04T09:40:40Z",
+    "modified": "2026-12-03T17:54:55",
+    "modified_gmt": "2026-12-03T16:54:55",
+    "page_id": 19172,
+    "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
+  },
+  "vegetables": [
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Shiitake",
+      "origin": "Paddenstoelenrijk uit Rossum",
+      "source_line": "Shiitake van Paddenstoelenrijk uit Rossum (Biologisch)"
+    },
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Paksoi",
+      "origin": "familie vd Meer uit Zeeland",
+      "source_line": "Paksoi van familie vd Meer uit Zeeland (Biologisch)"
+    },
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Rode kool",
+      "origin": "familie Dieleman uit Zeeland",
+      "source_line": "Rode kool van familie Dieleman uit Zeeland (Biologisch)"
+    },
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": true,
+      "included_in_two_person_box": true,
+      "name": "Paarse wortel",
+      "origin": "Peter vd Erve uit Goudswaard",
+      "source_line": "Paarse wortel van Peter vd Erve uit Goudswaard (Biologisch) *"
+    }
+  ],
+  "week": "2026-W50",
+  "week_number": 50
+}
