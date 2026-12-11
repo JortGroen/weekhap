@@ -1,0 +1,100 @@
+{
+  "content_hash": "e1743265aa0e7976a1a5ce53d052f952736ab04a6a0587504b56ce2c8162f85f",
+  "date_range_text": "14 t/m 20 dec",
+  "fruit": [
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Cranberry’s",
+      "origin": "familie Crouwers uit Krimpenerwaard",
+      "source_line": "Cranberry’s van familie Crouwers uit Krimpenerwaard (Biologisch)"
+    },
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Kaki",
+      "origin": "Italië",
+      "source_line": "Kaki uit Italië (Biologisch)"
+    },
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Bananen",
+      "origin": "de Dominicaanse republiek",
+      "source_line": "Bananen uit de Dominicaanse republiek (Biologisch)"
+    },
+    {
+      "category": "fruit",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": true,
+      "included_in_two_person_box": true,
+      "name": "Avocado",
+      "origin": "Spanje",
+      "source_line": "Avocado uit Spanje (Biologisch)*"
+    }
+  ],
+  "iso_year": 2026,
+  "planner_additions": [
+    {
+      "name": "Eieren",
+      "origin": "planner_rule",
+      "quantity": 6,
+      "unit": "stuks"
+    }
+  ],
+  "schema_version": 1,
+  "source": {
+    "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
+    "fetched_at": "2026-12-11T05:52:00Z",
+    "modified": "2026-12-10T16:41:20",
+    "modified_gmt": "2026-12-10T15:41:20",
+    "page_id": 19172,
+    "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
+  },
+  "vegetables": [
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Radicchio",
+      "origin": "Italië",
+      "source_line": "Radicchio uit Italië (Biologisch)"
+    },
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Knolselderij",
+      "origin": "familie Vader uit Oude-Tongen",
+      "source_line": "Knolselderij van familie Vader uit Oude-Tongen (Biologisch)"
+    },
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": false,
+      "included_in_two_person_box": true,
+      "name": "Krieltjes",
+      "origin": "Jelle Knoot uit Numansdorp",
+      "source_line": "Krieltjes van Jelle Knoot uit Numansdorp (Biologisch)"
+    },
+    {
+      "category": "vegetable",
+      "certification": "biologisch",
+      "excluded_from_one_person_box": true,
+      "included_in_two_person_box": true,
+      "name": "Chioggia biet",
+      "origin": "Peter vd Erve uit Goudswaard",
+      "source_line": "Chioggia biet van Peter vd Erve uit Goudswaard (Biologisch) *"
+    }
+  ],
+  "week": "2026-W51",
+  "week_number": 51
+}

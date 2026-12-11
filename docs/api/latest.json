@@ -1,120 +1,20 @@
 {
   "published_weeks": [
-    "2026-W49",
-    "2026-W50"
+    "2026-W50",
+    "2026-W51"
   ],
   "schema_version": 1,
   "source": {
     "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
-    "fetched_at": "2026-12-04T09:40:40Z",
-    "modified": "2026-12-03T17:54:55",
-    "modified_gmt": "2026-12-03T16:54:55",
+    "fetched_at": "2026-12-11T05:52:00Z",
+    "modified": "2026-12-10T16:41:20",
+    "modified_gmt": "2026-12-10T15:41:20",
     "page_id": 19172,
     "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
   },
   "weeks": {
-    "2026-W49": {
-      "content_hash": "b918a97a6fcf8c980bc75759ce038a3a4ba5d3bea52bfb2cea178b756eeaca02",
-      "date_range_text": "30 nov t/m 6 dec",
-      "fruit": [
-        {
-          "category": "fruit",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": false,
-          "included_in_two_person_box": true,
-          "name": "Conference peren",
-          "origin": "Lindegaard uit Beusichem",
-          "source_line": "Conference peren van Lindegaard uit Beusichem (Biologisch)"
-        },
-        {
-          "category": "fruit",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": false,
-          "included_in_two_person_box": true,
-          "name": "Kaki",
-          "origin": "Spanje",
-          "source_line": "Kaki uit Spanje (Biologisch)"
-        },
-        {
-          "category": "fruit",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": false,
-          "included_in_two_person_box": true,
-          "name": "Bananen",
-          "origin": "de Dominicaanse Republiek",
-          "source_line": "Bananen uit de Dominicaanse Republiek (Biologisch)"
-        },
-        {
-          "category": "fruit",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": true,
-          "included_in_two_person_box": true,
-          "name": "Mandarijnen",
-          "origin": "Spanje",
-          "source_line": "Mandarijnen uit Spanje (Biologisch)*"
-        }
-      ],
-      "iso_year": 2026,
-      "planner_additions": [
-        {
-          "name": "Eieren",
-          "origin": "planner_rule",
-          "quantity": 6,
-          "unit": "stuks"
-        }
-      ],
-      "schema_version": 1,
-      "source": {
-        "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
-        "fetched_at": "2026-12-04T09:40:40Z",
-        "modified": "2026-12-03T17:54:55",
-        "modified_gmt": "2026-12-03T16:54:55",
-        "page_id": 19172,
-        "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
-      },
-      "vegetables": [
-        {
-          "category": "vegetable",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": false,
-          "included_in_two_person_box": true,
-          "name": "Spruitjes",
-          "origin": "zorgboerderij De Zwaluw uit Lage Zwaluwe",
-          "source_line": "Spruitjes van zorgboerderij De Zwaluw uit Lage Zwaluwe (Biologisch)"
-        },
-        {
-          "category": "vegetable",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": false,
-          "included_in_two_person_box": true,
-          "name": "Chinese kool",
-          "origin": "familie Tielen uit noord-Limburg",
-          "source_line": "Chinese kool van familie Tielen uit noord-Limburg (Biologisch)"
-        },
-        {
-          "category": "vegetable",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": false,
-          "included_in_two_person_box": true,
-          "name": "Aardpeer",
-          "origin": "familie van Geffen uit Lelystad",
-          "source_line": "Aardpeer van familie van Geffen uit Lelystad (Biologisch)"
-        },
-        {
-          "category": "vegetable",
-          "certification": "biologisch",
-          "excluded_from_one_person_box": true,
-          "included_in_two_person_box": true,
-          "name": "Boerenkool",
-          "origin": "’t Veebroek uit Laren",
-          "source_line": "Boerenkool van ’t Veebroek uit Laren (Biologisch) *"
-        }
-      ],
-      "week": "2026-W49",
-      "week_number": 49
-    },
     "2026-W50": {
-      "content_hash": "cfc14ba12c9d5bb956da848834178cfb49397d618612e28684192219b479f60e",
+      "content_hash": "4caae8190592417d0969a1f734dd49c081e2d21e24ab97c8ab2f31a29a9c4a59",
       "date_range_text": "7 t/m 13 dec",
       "fruit": [
         {
@@ -166,9 +66,9 @@
       "schema_version": 1,
       "source": {
         "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
-        "fetched_at": "2026-12-04T09:40:40Z",
-        "modified": "2026-12-03T17:54:55",
-        "modified_gmt": "2026-12-03T16:54:55",
+        "fetched_at": "2026-12-11T05:52:00Z",
+        "modified": "2026-12-10T16:41:20",
+        "modified_gmt": "2026-12-10T15:41:20",
         "page_id": 19172,
         "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
       },
@@ -212,6 +112,106 @@
       ],
       "week": "2026-W50",
       "week_number": 50
+    },
+    "2026-W51": {
+      "content_hash": "e1743265aa0e7976a1a5ce53d052f952736ab04a6a0587504b56ce2c8162f85f",
+      "date_range_text": "14 t/m 20 dec",
+      "fruit": [
+        {
+          "category": "fruit",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": false,
+          "included_in_two_person_box": true,
+          "name": "Cranberry’s",
+          "origin": "familie Crouwers uit Krimpenerwaard",
+          "source_line": "Cranberry’s van familie Crouwers uit Krimpenerwaard (Biologisch)"
+        },
+        {
+          "category": "fruit",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": false,
+          "included_in_two_person_box": true,
+          "name": "Kaki",
+          "origin": "Italië",
+          "source_line": "Kaki uit Italië (Biologisch)"
+        },
+        {
+          "category": "fruit",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": false,
+          "included_in_two_person_box": true,
+          "name": "Bananen",
+          "origin": "de Dominicaanse republiek",
+          "source_line": "Bananen uit de Dominicaanse republiek (Biologisch)"
+        },
+        {
+          "category": "fruit",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": true,
+          "included_in_two_person_box": true,
+          "name": "Avocado",
+          "origin": "Spanje",
+          "source_line": "Avocado uit Spanje (Biologisch)*"
+        }
+      ],
+      "iso_year": 2026,
+      "planner_additions": [
+        {
+          "name": "Eieren",
+          "origin": "planner_rule",
+          "quantity": 6,
+          "unit": "stuks"
+        }
+      ],
+      "schema_version": 1,
+      "source": {
+        "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
+        "fetched_at": "2026-12-11T05:52:00Z",
+        "modified": "2026-12-10T16:41:20",
+        "modified_gmt": "2026-12-10T15:41:20",
+        "page_id": 19172,
+        "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
+      },
+      "vegetables": [
+        {
+          "category": "vegetable",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": false,
+          "included_in_two_person_box": true,
+          "name": "Radicchio",
+          "origin": "Italië",
+          "source_line": "Radicchio uit Italië (Biologisch)"
+        },
+        {
+          "category": "vegetable",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": false,
+          "included_in_two_person_box": true,
+          "name": "Knolselderij",
+          "origin": "familie Vader uit Oude-Tongen",
+          "source_line": "Knolselderij van familie Vader uit Oude-Tongen (Biologisch)"
+        },
+        {
+          "category": "vegetable",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": false,
+          "included_in_two_person_box": true,
+          "name": "Krieltjes",
+          "origin": "Jelle Knoot uit Numansdorp",
+          "source_line": "Krieltjes van Jelle Knoot uit Numansdorp (Biologisch)"
+        },
+        {
+          "category": "vegetable",
+          "certification": "biologisch",
+          "excluded_from_one_person_box": true,
+          "included_in_two_person_box": true,
+          "name": "Chioggia biet",
+          "origin": "Peter vd Erve uit Goudswaard",
+          "source_line": "Chioggia biet van Peter vd Erve uit Goudswaard (Biologisch) *"
+        }
+      ],
+      "week": "2026-W51",
+      "week_number": 51
     }
   }
 }
