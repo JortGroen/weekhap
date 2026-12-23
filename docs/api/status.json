@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-11T05:52:00Z",
+  "last_success": "2026-12-23T18:59:01Z",
   "observed_modified_history": [
     "2026-08-27T10:20:54",
     "2026-09-03T12:58:09",
@@ -19,19 +19,20 @@
     "2026-11-19T14:43:08",
     "2026-11-26T15:25:12",
     "2026-12-03T16:54:55",
-    "2026-12-10T15:41:20"
+    "2026-12-10T15:41:20",
+    "2026-12-23T16:07:31"
   ],
-  "publication_hash": "a3c7d3b8757994f832b8b8c0e6793c3c8c7b92415d756532cdb18226b1cfbcbc",
+  "publication_hash": "494b36a42078ce20c6ebf0b9b84ea82613e8874368a75f97faaf6e8099ff4bd0",
   "published_weeks": [
     "2026-W50",
     "2026-W51"
   ],
-  "source_modified": "2026-12-10T16:41:20",
-  "source_modified_gmt": "2026-12-10T15:41:20",
+  "source_modified": "2026-12-23T17:07:31",
+  "source_modified_gmt": "2026-12-23T16:07:31",
   "status": "ok",
   "warnings": [],
   "week_hashes": {
-    "2026-W50": "4caae8190592417d0969a1f734dd49c081e2d21e24ab97c8ab2f31a29a9c4a59",
-    "2026-W51": "e1743265aa0e7976a1a5ce53d052f952736ab04a6a0587504b56ce2c8162f85f"
+    "2026-W50": "ab74f61c114249404dc908bb65ff984ed69f1a8fc6087dc526fa6f12adbbc4b9",
+    "2026-W51": "538aa7ffa7ac85c2e1a90b0dff0f574221b1f95b6d90fbe8a61a12874e68dc09"
   }
 }

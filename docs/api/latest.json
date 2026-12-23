@@ -6,15 +6,15 @@
   "schema_version": 1,
   "source": {
     "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
-    "fetched_at": "2026-12-11T05:52:00Z",
-    "modified": "2026-12-10T16:41:20",
-    "modified_gmt": "2026-12-10T15:41:20",
+    "fetched_at": "2026-12-23T18:59:01Z",
+    "modified": "2026-12-23T17:07:31",
+    "modified_gmt": "2026-12-23T16:07:31",
     "page_id": 19172,
     "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
   },
   "weeks": {
     "2026-W50": {
-      "content_hash": "4caae8190592417d0969a1f734dd49c081e2d21e24ab97c8ab2f31a29a9c4a59",
+      "content_hash": "ab74f61c114249404dc908bb65ff984ed69f1a8fc6087dc526fa6f12adbbc4b9",
       "date_range_text": "7 t/m 13 dec",
       "fruit": [
         {
@@ -66,9 +66,9 @@
       "schema_version": 1,
       "source": {
         "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
-        "fetched_at": "2026-12-11T05:52:00Z",
-        "modified": "2026-12-10T16:41:20",
-        "modified_gmt": "2026-12-10T15:41:20",
+        "fetched_at": "2026-12-23T18:59:01Z",
+        "modified": "2026-12-23T17:07:31",
+        "modified_gmt": "2026-12-23T16:07:31",
         "page_id": 19172,
         "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
       },
@@ -114,7 +114,7 @@
       "week_number": 50
     },
     "2026-W51": {
-      "content_hash": "e1743265aa0e7976a1a5ce53d052f952736ab04a6a0587504b56ce2c8162f85f",
+      "content_hash": "538aa7ffa7ac85c2e1a90b0dff0f574221b1f95b6d90fbe8a61a12874e68dc09",
       "date_range_text": "14 t/m 20 dec",
       "fruit": [
         {
@@ -166,9 +166,9 @@
       "schema_version": 1,
       "source": {
         "api_url": "https://hoevebiesland.nl/wp-json/wp/v2/pages/19172",
-        "fetched_at": "2026-12-11T05:52:00Z",
-        "modified": "2026-12-10T16:41:20",
-        "modified_gmt": "2026-12-10T15:41:20",
+        "fetched_at": "2026-12-23T18:59:01Z",
+        "modified": "2026-12-23T17:07:31",
+        "modified_gmt": "2026-12-23T16:07:31",
         "page_id": 19172,
         "url": "https://hoevebiesland.nl/kistjevolsmaak/deze-week-in-je-kistje/"
       },
